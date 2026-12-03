@@ -192,6 +192,37 @@
               "version": "4.5.0"
             }
           ]
+        },
+        {
+          "name": "ClearCore",
+          "architecture": "sam",
+          "version": "1.8.0",
+          "category": "Contributed",
+          "help": {
+            "online": "https://teknic-inc.github.io/ClearCore-library/"
+          },
+          "url": "https://www.teknic.com/files/downloads/ClearCore-1.8.0.zip",
+          "archiveFileName": "ClearCore-1.8.0.zip",
+          "checksum": "SHA-256:1920a5da7c9d2d96df74ad256ec32d82e395eae29d7aaa7afb269607c3356d4d",
+          "size": "5189528",
+          "boards": [{ "name": "ClearCore" }],
+          "toolsDependencies": [
+            {
+              "packager": "arduino",
+              "name": "arm-none-eabi-gcc",
+              "version": "7-2017q4"
+            },
+            {
+              "packager": "arduino",
+              "name": "bossac",
+              "version": "1.9.1-arduino1"
+            },
+            {
+              "name": "CMSIS",
+              "packager": "arduino",
+              "version": "4.5.0"
+            }
+          ]
         }
       ]
     }

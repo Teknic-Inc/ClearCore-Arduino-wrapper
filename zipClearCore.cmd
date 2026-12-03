@@ -1,11 +1,11 @@
-set ver=1.7.4
+set ver=1.8.0
 rem set version=shell git describe --dirty --always --tags
 
 rem Build libClearCore and LwIP
 "C:\Program Files (x86)\Atmel\Studio\7.0\AtmelStudio.exe" Teknic\libClearCore\ClearCore.atsln /build release
 "C:\Program Files (x86)\Atmel\Studio\7.0\AtmelStudio.exe" Teknic\LwIP\LwIP.atsln /build release
 
-python keywordify.py -S -p .\ 
+python keywordify.py -S -p .\
 
 set zipDir=ClearCore-%ver%
 
@@ -26,6 +26,7 @@ rd /s /q .\Debug
 rd /s /q .\Release
 rd /s /q .\.vscode
 rd /s /q .\Teknic\libClearCore\inc-doc
+rd /s /q .\Teknic\libClearCore\Doc\doxygen-awesome-css
 del .\zipClearCore.cmd
 del .\package_clearcore_index.json
 
