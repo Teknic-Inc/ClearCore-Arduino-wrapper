@@ -27,8 +27,9 @@ For git 1.8.2 or above, the option --remote was added to support updating to lat
 1. Make necessary changes to arduino wrapper code
 2. Make necessary changes to ClearCore-library and pull in those changes by updating the submodule (see above)
 3. Open `zipClearCore.cmd` and set the `ver` variable to your desired version (1.X.X)
-4. Run `zipClearCore.cmd`
+5. Delete all previous `ClearCore-X.X.X.zip` files so they don't get bundled into the release.
+6. Run `zipClearCore.cmd`
     1. This builds/compiles libClearCore and LwIP and zips up necessary packages into a file called `ClearCore-1.X.X.zip`
     2. It also hashes the zip it just created with SHA256 to be placed in the new entry in package_clearcore_index.json
-5. Copy the SHA256 hash and the size in bytes to make a new entry in the `package_clearcore_index.json`
+7. Copy the SHA256 hash and the size in bytes to make a new entry in the `package_clearcore_index.json`
     1. Reference previous entries for syntax

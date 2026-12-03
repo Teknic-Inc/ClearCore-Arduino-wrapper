@@ -61,6 +61,7 @@ StepGenerator	KEYWORD1
 SysManager	KEYWORD1
 SysMgr	KEYWORD1
 SysTiming	KEYWORD1
+TcpData	KEYWORD1
 TimingMgr	KEYWORD1
 UsbManager	KEYWORD1
 XBee	KEYWORD1
@@ -185,7 +186,6 @@ LimitSwitchNeg	KEYWORD2
 LimitSwitchPos	KEYWORD2
 LinkClose	KEYWORD2
 LocalIp	KEYWORD2
-LocalPort	KEYWORD2
 MacAddress	KEYWORD2
 Microseconds	KEYWORD2
 Mode	KEYWORD2
@@ -301,6 +301,9 @@ Velocity	KEYWORD2
 VelocityRefCommanded	KEYWORD2
 WaitForTransmitIdle	KEYWORD2
 WaitForWriteFinish	KEYWORD2
+alloc	KEYWORD2
+get	KEYWORD2
+release	KEYWORD2
 
 # Public Constants
 A10	LITERAL1
